@@ -1,0 +1,12 @@
+flutter/ephemeral
+
+# platform specific auto-generated files
+web/
+android/build/
+android/.graddle/
+ios/build/
+linux/build
+macos/build
+windows/build/
+ios/Flutter/
+ios/Runner.xcodeproj/project.xcworkspace/
